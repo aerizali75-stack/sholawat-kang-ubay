@@ -1,0 +1,2 @@
+Letakkan file MP3 (dan lirik .txt/.lrc opsional dengan nama sama) untuk Album Sholawat 12 di folder ini.
+File INFO.txt ini otomatis diabaikan oleh pemindai audio aplikasi.

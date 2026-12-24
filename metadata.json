@@ -1,0 +1,6 @@
+{
+  "name": "SHOLAWAT KANG UBAY",
+  "description": "Pemutar musik MP3 offline khusus sholawat, qasidah, hadroh, dan lagu Islami dengan Media3 ExoPlayer, lirik, equalizer, dan impor folder SAF.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

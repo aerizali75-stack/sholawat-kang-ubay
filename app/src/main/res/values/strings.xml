@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">SHOLAWAT KANG UBAY</string>
+    <string name="institution_name">PONPES Roudlotul \'Ulum</string>
+    <string name="institution_address">Kp. Cisasawi Desa Cihanjuang Kec. Parongpong Kab. Bandung Barat</string>
+    <string name="notification_channel_name">Pemutar Sholawat</string>
+    <string name="notification_channel_description">Kontrol pemutaran audio sholawat di latar belakang</string>
+</resources>
