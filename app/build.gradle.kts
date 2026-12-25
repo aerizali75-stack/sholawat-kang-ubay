@@ -9,14 +9,15 @@ plugins {
 }
 
 android {
-    
-buildTypes {
+  buildTypes {
     debug {
+        // Untuk pengujian APK
         isMinifyEnabled = false
         isShrinkResources = false
     }
 
     release {
+        // Untuk APK distribusi
         isMinifyEnabled = true
         isShrinkResources = true
 
@@ -27,9 +28,7 @@ buildTypes {
             "proguard-rules.pro"
         )
     }
-}
-
-            
+  
   namespace = "com.example"
   compileSdk { version = release(37) { minorApiLevel = 0 } }
 
