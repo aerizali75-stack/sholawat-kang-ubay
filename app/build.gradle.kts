@@ -9,7 +9,8 @@ plugins {
 }
 
 android {
-  buildTypes {
+  
+buildTypes {
     debug {
         // Untuk pengujian APK
         isMinifyEnabled = false
@@ -28,6 +29,7 @@ android {
             "proguard-rules.pro"
         )
     }
+}
   
   namespace = "com.example"
   compileSdk { version = release(37) { minorApiLevel = 0 } }
