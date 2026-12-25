@@ -9,6 +9,18 @@ plugins {
 }
 
 android {
+    buildTypes {
+        release {
+            isMinifyEnabled = true
+            isShrinkResources = true
+
+            proguardFiles(
+                getDefaultProguardFile(
+                    "proguard-android-optimize.txt"
+                ),
+                "proguard-rules.pro"
+            )
+            
   namespace = "com.example"
   compileSdk { version = release(37) { minorApiLevel = 0 } }
 
