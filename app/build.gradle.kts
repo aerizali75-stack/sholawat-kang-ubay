@@ -9,28 +9,6 @@ plugins {
 }
 
 android {
-  
-buildTypes {
-    debug {
-        // Untuk pengujian APK
-        isMinifyEnabled = false
-        isShrinkResources = false
-    }
-
-    release {
-        // Untuk APK distribusi
-        isMinifyEnabled = true
-        isShrinkResources = true
-
-        proguardFiles(
-            getDefaultProguardFile(
-                "proguard-android-optimize.txt"
-            ),
-            "proguard-rules.pro"
-        )
-    }
-}
-  
   namespace = "com.example"
   compileSdk { version = release(37) { minorApiLevel = 0 } }
 
@@ -62,21 +40,36 @@ buildTypes {
     }
   }
 
-  buildTypes {
-    release {
-      isCrunchPngs = false
-      isMinifyEnabled = false
-      proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
-      // Do not remove or modify this signingConfig assignment. It is necessary for Android apps in
-      // AI Studio.
-      signingConfig = signingConfigs.getByName("release")
-    }
+buildTypes {
     debug {
-      // Do not remove or modify this signingConfig assignment. It is necessary for Android apps in
-      // AI Studio.
-      signingConfig = signingConfigs.getByName("debugConfig")
+        isMinifyEnabled = false
+        isShrinkResources = false
+
+        // Pertahankan signing AI Studio
+        signingConfig = signingConfigs.getByName("debugConfig")
     }
-  }
+
+    release {
+        isCrunchPngs = false
+
+        // Optimasi ukuran kode
+        isMinifyEnabled = true
+
+        // Matikan sementara agar build lebih stabil
+        isShrinkResources = false
+
+        proguardFiles(
+            getDefaultProguardFile(
+                "proguard-android-optimize.txt"
+            ),
+            "proguard-rules.pro"
+        )
+
+        // Pertahankan signing AI Studio
+        signingConfig = signingConfigs.getByName("release")
+    }
+}
+
   compileOptions {
     sourceCompatibility = JavaVersion.VERSION_11
     targetCompatibility = JavaVersion.VERSION_11
